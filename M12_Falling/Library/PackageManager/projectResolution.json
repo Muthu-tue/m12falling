@@ -1,0 +1,565 @@
+{
+  "context": {
+    "projectPath": "/Users/muthukkumarrb/bug/M12_Falling/Packages",
+    "unityVersion": "6000.6.11f1"
+  },
+  "inputs": [
+    "/Users/muthukkumarrb/bug/M12_Falling/Packages/manifest.json",
+    "/Users/muthukkumarrb/bug/M12_Falling/Packages/packages-lock.json",
+    "/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
+  ],
+  "outputs": {
+    "com.unity.collab-proxy@2.14.0": {
+      "name": "com.unity.collab-proxy",
+      "displayName": "Unity Version Control",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.collab-proxy@ac5a9def1e96",
+      "fingerprint": "ac5a9def1e96ce88b8e364a01fb299d3b800e882",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "2.14.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.feature.2d@2.0.2": {
+      "name": "com.unity.feature.2d",
+      "displayName": "2D",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.feature.2d@11724ae7e5b5",
+      "fingerprint": "11724ae7e5b5e94c46d262628a511d368b4c2106",
+      "version": "2.0.2",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.ide.rider@3.1.0": {
+      "name": "com.unity.ide.rider",
+      "displayName": "JetBrains Rider Editor",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.ide.rider@570989d4a882",
+      "fingerprint": "570989d4a88246414b032dbbd9c0395f928933f2",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "3.1.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.ide.visualstudio@2.0.26": {
+      "name": "com.unity.ide.visualstudio",
+      "displayName": "Visual Studio Editor",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f",
+      "fingerprint": "a99d56dec63ffb3a911a5a9bce9b77ba862a601c",
+      "editorCompatibility": "2021.3.0a1",
+      "version": "2.0.26",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.inputsystem@1.20.1": {
+      "name": "com.unity.inputsystem",
+      "displayName": "Input System",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.inputsystem@2436e68c60c4",
+      "fingerprint": "2436e68c60c469edbccef8f6b3c319b9441f4675",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "1.20.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.multiplayer.center@2.1.0": {
+      "name": "com.unity.multiplayer.center",
+      "displayName": "Multiplayer Center",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.multiplayer.center@95d2d3515ad6",
+      "fingerprint": "95d2d3515ad624e7e619c876ebe6a64e80cae4b4",
+      "version": "2.1.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.test-framework@1.8.0": {
+      "name": "com.unity.test-framework",
+      "displayName": "Test Framework",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.test-framework@01a8b42f9cf6",
+      "fingerprint": "01a8b42f9cf63ff6c81da13c94a521aa4e09d268",
+      "version": "1.8.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.timeline@6.6.0": {
+      "name": "com.unity.timeline",
+      "displayName": "Timeline",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.timeline@da5138fccaf6",
+      "fingerprint": "da5138fccaf64564f09157beb62671094ec2f905",
+      "version": "6.6.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.ugui@2.6.0": {
+      "name": "com.unity.ugui",
+      "displayName": "uGUI",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.ugui@94a7352bff9c",
+      "fingerprint": "94a7352bff9cd8657181d0d07561f3e5d10158ff",
+      "version": "2.6.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.visualscripting@1.9.13": {
+      "name": "com.unity.visualscripting",
+      "displayName": "Visual Scripting",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.visualscripting@f7fc8a0b602c",
+      "fingerprint": "f7fc8a0b602c998ea6404d87f349b57562b248a2",
+      "editorCompatibility": "6000.0.0a1",
+      "version": "1.9.13",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.modules.accessibility@1.0.0": {
+      "name": "com.unity.modules.accessibility",
+      "displayName": "Accessibility",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.accessibility",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.adaptiveperformance@1.0.0": {
+      "name": "com.unity.modules.adaptiveperformance",
+      "displayName": "Adaptive Performance",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.adaptiveperformance",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.ai@1.0.0": {
+      "name": "com.unity.modules.ai",
+      "displayName": "AI",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.ai",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.androidjni@1.0.0": {
+      "name": "com.unity.modules.androidjni",
+      "displayName": "Android JNI",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.androidjni",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.animation@1.0.0": {
+      "name": "com.unity.modules.animation",
+      "displayName": "Animation",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.animation",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.assetbundle@1.0.0": {
+      "name": "com.unity.modules.assetbundle",
+      "displayName": "Asset Bundle",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.assetbundle",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.audio@1.0.0": {
+      "name": "com.unity.modules.audio",
+      "displayName": "Audio",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.audio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.cloth@1.0.0": {
+      "name": "com.unity.modules.cloth",
+      "displayName": "Cloth",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.cloth",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.director@1.0.0": {
+      "name": "com.unity.modules.director",
+      "displayName": "Director",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.director",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imageconversion@1.0.0": {
+      "name": "com.unity.modules.imageconversion",
+      "displayName": "Image Conversion",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.imageconversion",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.imgui@1.0.0": {
+      "name": "com.unity.modules.imgui",
+      "displayName": "IMGUI",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.imgui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.jsonserialize@1.0.0": {
+      "name": "com.unity.modules.jsonserialize",
+      "displayName": "JSONSerialize",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.jsonserialize",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.particlesystem@1.0.0": {
+      "name": "com.unity.modules.particlesystem",
+      "displayName": "Particle System",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.particlesystem",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics@1.0.0": {
+      "name": "com.unity.modules.physics",
+      "displayName": "Physics",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.physics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physics2d@1.0.0": {
+      "name": "com.unity.modules.physics2d",
+      "displayName": "Physics 2D",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.physics2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.physicscore2d@1.0.0": {
+      "name": "com.unity.modules.physicscore2d",
+      "displayName": "Physics Core 2D",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.physicscore2d",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.screencapture@1.0.0": {
+      "name": "com.unity.modules.screencapture",
+      "displayName": "Screen Capture",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.screencapture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.terrain@1.0.0": {
+      "name": "com.unity.modules.terrain",
+      "displayName": "Terrain",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.terrain",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.terrainphysics@1.0.0": {
+      "name": "com.unity.modules.terrainphysics",
+      "displayName": "Terrain Physics",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.terrainphysics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.tetgen@1.0.0": {
+      "name": "com.unity.modules.tetgen",
+      "displayName": "Tetgen",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.tetgen",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.tilemap@1.0.0": {
+      "name": "com.unity.modules.tilemap",
+      "displayName": "Tilemap",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.tilemap",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.timelinefoundation@1.0.0": {
+      "name": "com.unity.modules.timelinefoundation",
+      "displayName": "Timeline Foundation",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.timelinefoundation",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.ui@1.0.0": {
+      "name": "com.unity.modules.ui",
+      "displayName": "UI",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.ui",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.uielements@1.0.0": {
+      "name": "com.unity.modules.uielements",
+      "displayName": "UIElements",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.uielements",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.umbra@1.0.0": {
+      "name": "com.unity.modules.umbra",
+      "displayName": "Umbra",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.umbra",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unityanalytics@1.0.0": {
+      "name": "com.unity.modules.unityanalytics",
+      "displayName": "Unity Analytics",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.unityanalytics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequest@1.0.0": {
+      "name": "com.unity.modules.unitywebrequest",
+      "displayName": "Unity Web Request",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.unitywebrequest",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequestassetbundle@1.0.0": {
+      "name": "com.unity.modules.unitywebrequestassetbundle",
+      "displayName": "Unity Web Request Asset Bundle",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequestaudio@1.0.0": {
+      "name": "com.unity.modules.unitywebrequestaudio",
+      "displayName": "Unity Web Request Audio",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.unitywebrequestaudio",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequesttexture@1.0.0": {
+      "name": "com.unity.modules.unitywebrequesttexture",
+      "displayName": "Unity Web Request Texture",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.unitywebrequesttexture",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.unitywebrequestwww@1.0.0": {
+      "name": "com.unity.modules.unitywebrequestwww",
+      "displayName": "Unity Web Request WWW",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.unitywebrequestwww",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vectorgraphics@1.0.0": {
+      "name": "com.unity.modules.vectorgraphics",
+      "displayName": "Vector Graphics",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.vectorgraphics",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.vehicles@1.0.0": {
+      "name": "com.unity.modules.vehicles",
+      "displayName": "Vehicles",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.vehicles",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.video@1.0.0": {
+      "name": "com.unity.modules.video",
+      "displayName": "Video",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.video",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.wind@1.0.0": {
+      "name": "com.unity.modules.wind",
+      "displayName": "Wind",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.wind",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.xr@1.0.0": {
+      "name": "com.unity.modules.xr",
+      "displayName": "XR",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.xr",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.subsystems@1.0.0": {
+      "name": "com.unity.modules.subsystems",
+      "displayName": "Subsystems",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.subsystems",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.modules.hierarchycore@1.0.0": {
+      "name": "com.unity.modules.hierarchycore",
+      "displayName": "Hierarchy Core",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.modules.hierarchycore",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.ext.nunit@2.1.0": {
+      "name": "com.unity.ext.nunit",
+      "displayName": "Custom NUnit",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.ext.nunit@0198eae3b53e",
+      "fingerprint": "0198eae3b53e4b243332e89e4af7bd396715ad55",
+      "version": "2.1.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.animation@16.0.1": {
+      "name": "com.unity.2d.animation",
+      "displayName": "2D Animation",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.animation@899988b542b9",
+      "fingerprint": "899988b542b9740a071c9596bc865d47abdf03d7",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "16.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.pixel-perfect@6.0.0": {
+      "name": "com.unity.2d.pixel-perfect",
+      "displayName": "2D Pixel Perfect",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.pixel-perfect@a860cb24a0cc",
+      "fingerprint": "a860cb24a0ccd3450cfd7a009b379fa98c353b6f",
+      "editorCompatibility": "6000.5.0a7",
+      "version": "6.0.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.psdimporter@15.0.1": {
+      "name": "com.unity.2d.psdimporter",
+      "displayName": "2D PSD Importer",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.psdimporter@e02a9153d8d9",
+      "fingerprint": "e02a9153d8d9c38fb9fb158b2bb7bca00e309777",
+      "editorCompatibility": "6000.6.0a7",
+      "version": "15.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.sprite@1.0.0": {
+      "name": "com.unity.2d.sprite",
+      "displayName": "2D Sprite",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.sprite@752945c75a6f",
+      "fingerprint": "752945c75a6f582fe9c61947f5abc1d0e29a7348",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.spriteshape@16.0.0": {
+      "name": "com.unity.2d.spriteshape",
+      "displayName": "2D SpriteShape",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3",
+      "fingerprint": "42798c9d35d3d83466a6eac06e49b1c4284e0514",
+      "editorCompatibility": "6000.6.0a7",
+      "version": "16.0.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.tilemap@1.0.0": {
+      "name": "com.unity.2d.tilemap",
+      "displayName": "2D Tilemap Editor",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.tilemap@f4c7bd71ac8a",
+      "fingerprint": "f4c7bd71ac8a9a4c9d4f2da45a8fe8d8148faf62",
+      "version": "1.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.2d.tilemap.extras@9.0.1": {
+      "name": "com.unity.2d.tilemap.extras",
+      "displayName": "2D Tilemap Extras",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.tilemap.extras@9446f3c60919",
+      "fingerprint": "9446f3c609197cd7907ef77556c62aa26a909b11",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "9.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.aseprite@6.0.0": {
+      "name": "com.unity.2d.aseprite",
+      "displayName": "2D Aseprite Importer",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.aseprite@ab909e3e9b5f",
+      "fingerprint": "ab909e3e9b5fc0499b261a0c86d0c633a37f3931",
+      "editorCompatibility": "6000.6.0a6",
+      "version": "6.0.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.tooling@4.0.1": {
+      "name": "com.unity.2d.tooling",
+      "displayName": "2D Tooling",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.tooling@4e93af4036ee",
+      "fingerprint": "4e93af4036eea692dc0254a16e5868baa132a7ab",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "4.0.1",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.2d.common@15.0.0": {
+      "name": "com.unity.2d.common",
+      "displayName": "2D Common",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.2d.common@b779c433ed47",
+      "fingerprint": "b779c433ed47e1d0311603b4e9f30cdcb66e5628",
+      "editorCompatibility": "6000.6.0a1",
+      "version": "15.0.0",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.mathematics@1.4.0": {
+      "name": "com.unity.mathematics",
+      "displayName": "Mathematics",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.mathematics@8306a64d0cd6",
+      "fingerprint": "8306a64d0cd683e2e50ce0d909c1f82e70f75669",
+      "version": "1.4.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.collections@6.6.0": {
+      "name": "com.unity.collections",
+      "displayName": "Collections",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.collections@c70d71c1212e",
+      "fingerprint": "c70d71c1212e53664084048ba2835d4f851eefa6",
+      "version": "6.6.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.burst@2.0.0": {
+      "name": "com.unity.burst",
+      "displayName": "Burst",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.burst@626e66ab421b",
+      "fingerprint": "626e66ab421bf31cfa602bb20675290e2a514b01",
+      "version": "2.0.0",
+      "source": "builtin",
+      "testable": false
+    },
+    "com.unity.nuget.mono-cecil@1.11.6": {
+      "name": "com.unity.nuget.mono-cecil",
+      "displayName": "Mono Cecil",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff",
+      "fingerprint": "ecb9724e46fff855c46a4f37f0a3377a3cfffc06",
+      "editorCompatibility": "2019.4.0a1",
+      "version": "1.11.6",
+      "source": "registry",
+      "testable": false
+    },
+    "com.unity.test-framework.performance@6.6.0": {
+      "name": "com.unity.test-framework.performance",
+      "displayName": "Performance testing API",
+      "resolvedPath": "/Users/muthukkumarrb/bug/M12_Falling/Library/PackageCache/com.unity.test-framework.performance@816c370aad5b",
+      "fingerprint": "816c370aad5bf8dd4700e355114511008d41f388",
+      "version": "6.6.0",
+      "source": "builtin",
+      "testable": false
+    }
+  }
+}

@@ -1,0 +1,289 @@
+Unity Editor version:    6000.6.11f1 (34837772f4f8)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              YES
+macOS version:           Version 26.1 (Build 25B78)
+Darwin version:          25.1.0
+Architecture:            arm64
+Running under Rosetta:   NO
+Available memory:        8192 MB
+Date:                    2026-12-02T22:32:23Z
+
+COMMAND LINE ARGUMENTS:
+/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/MacOS/Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW1
+-projectPath
+/Users/muthukkumarrb/bug/M12_Falling
+-logFile
+Logs/AssetImportWorkerHW1.log
+-srvPort
+57250
+-parentPid
+34038
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+42f6455a-b54b-42f1-a2a1-f7734984d8ab
+-analyticsLocalProjectId
+0823df81e0dc4f04a9fffb9b75ee6871
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+dfe08203b6bac353c702e39965f19c403b31dcf8
+-cbmMachineId
+BzHvQRTtAKYUYPpyLNNv1Ezk6OY=
+-licensingIpc
+LicenseClient-muthukkumarrb
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+3
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-metal
+-name AssetImport
+Successfully changed project path to: /Users/muthukkumarrb/bug/M12_Falling
+/Users/muthukkumarrb/bug/M12_Falling
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [8302321792]  Target information:
+
+Player connection [8302321792]  * "[IP] 192.168.0.154 [Port] 0 [Flags] 2 [Guid] 886813614 [EditorId] 886813614 [Version] 1048832 [Id] OSXEditor(0,Muthukkumars-MacBook-Pro.local) [Debug] 1 [PackageName] OSXEditor [ProjectName] Editor" 
+
+Player connection [8302321792] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8302321792] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 3
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 789b18783a30949b4aba278c0370dbd7
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052672
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Library Redirect Path: Library/
+Refreshing native plugins compatible for Editor in 39.35 ms, found 3 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=16384, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /Users/muthukkumarrb/bug/M12_Falling/Assets
+Forcing GfxDevice: Metal
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+ preferred device: Apple M2 (high power)
+Metal devices available: 1
+0: Apple M2 (high power)
+Using device Apple M2 (high power)
+Initializing Metal device caps: Apple M2
+Mac GPU Family: 2
+Apple GPU Family: 8
+MSL Version: 3.0
+Has Float MSAA: 1
+Has Float Filtering: 1
+ReadWrite Texture Tier: 2
+Initialize mono
+Mono path[0] = '/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/Managed'
+Mono path[1] = '/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/lib/mono/unityjit-macos'
+Mono config path = '/Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Resources/Scripting/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56729
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /Applications/Unity/Hub/Editor/6000.6.11f1/PlaybackEngines/MacStandaloneSupport/UnityEditor.OSXStandalone.Extensions.dll
+Registered in 0.002529 seconds.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.038 seconds
+Domain Reload Profiling: 3458ms
+	BeginReloadAssembly (272ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (48ms)
+	initialDomainReloadingComplete (210ms)
+	LoadAllAssembliesAndSetupDomain (878ms)
+		LoadAssemblies (271ms)
+		TypeCache.Refresh (539ms)
+			TypeCache.ScanAssembly (470ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (2039ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			BeforeProcessingInitializeOnLoad (261ms)
+			ProcessInitializeOnLoadAttributes (195ms)
+			ProcessInitializeOnLoadMethodAttributes (1243ms)
+Initializing Unity extensions:
+[Licensing::Module] Connecting to the Unity Licensing Client...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-muthukkumarrb" at "2026-12-02T22:32:30.169632Z"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              b2f83e52669a4b5e8e662b6a852e430e
+  Correlation Id:          766e624bac9b7566a766c599695a0e73
+  External correlation Id: 2691622056775489061
+  Machine Id:              BzHvQRTtAKYUYPpyLNNv1Ezk6OY=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-muthukkumarrb" (connect: 0.00s, validation: 0.00s, handshake: 0.33s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-muthukkumarrb-notifications" at "2026-12-02T22:32:30.501109Z"
+[Licensing::Module] The re-connection attempt was successful.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 9072492828759-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+[CoreBusinessMetrics] Unexpected thread when updating session info.
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 12.08 ms, found 3 plugins.
+Native extension for OSXStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.181 seconds
+Domain Reload Profiling: 3085ms
+	BeginReloadAssembly (419ms)
+		DisableScriptedObjects (15ms)
+		CreateAndSetChildDomain (98ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (35ms)
+	initialDomainReloadingComplete (85ms)
+	LoadAllAssembliesAndSetupDomain (1349ms)
+		LoadAssemblies (570ms)
+		TypeCache.Refresh (495ms)
+			TypeCache.ScanAssembly (443ms)
+		AnalyzeDomain (150ms)
+			BuildScriptInfoCaches (141ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (1183ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (183ms)
+			ProcessInitializeOnLoadAttributes (579ms)
+			ProcessInitializeOnLoadMethodAttributes (89ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Failed to listen on local IPC stream. Error code 0x80000003 (Name in use).
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Launching external process: /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Shader compiler: failed to launch and initialize compiler executable, even after 10 retries
+Shader compiler initialization error: Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+Fatal Error! Shader compiler initialization error: Failed to get ipc connection from UnityShaderCompiler shader compiler! Error code 0x80000006 (Not listening). /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/UnityShaderCompiler
+
+Obtained 43 stack frames.
+#0  0x000001823af5b0 in __pthread_kill
+#1  0x000001822ee850 in abort
+#2  0x00000100fedfcc in __cxx_global_var_init.4
+#3  0x000001011177cc in EditorMonoConsole::LogToConsoleImplementation(CppLogEntry&)
+#4  0x0000010111707c in EditorMonoConsole::LogToConsoleImplementation(DebugStringToFileData const&)
+#5  0x00000101118594 in LogToConsoleImplementation(DebugStringToFileData const&)
+#6  0x0000010398fca0 in DebugStringToFilePostprocessedStacktrace(DebugStringToFileData const&)
+#7  0x0000010399032c in DebugStringToFile(DebugStringToFileData const&)
+#8  0x000001019699a8 in GetShaderCompilerPerThreadInternal()
+#9  0x0000010196a018 in GetShaderCompilerVersion(ShaderCompilerPlatform)
+#10 0x00000103315ac4 in GetShaderCompilerCacheIdentifier(ShaderCompilerPlatform, ShaderCompilerToolchain, unsigned int, unsigned int)
+#11 0x000001010d3c6c in GetSubProgramForShaderSnippet(ShaderLab::Program*, SubProgramCompilationContext const&, ShaderLab::Pass*, ShaderSnippet const&, ShaderType, unsigned int, fixed_bitset<39, unsigned int> const&, BuildTargetSelection, ShaderCompilerPlatform, ShaderSnippetResult&, ShaderRequirements, ShaderRuntime::Variants::AsyncCompilationMode, unsigned int, unsigned int, bool, bool, bool, bool)
+#12 0x00000103381cac in ShaderLab::Program::CompileShaderSubProgram(SubProgramCompilationContext const&, BuildTargetSelection const&, bool, bool, ShaderLab::Pass*, ShaderSnippet const&, unsigned int, ShaderSnippetResult&, ShaderRequirements, ShaderRuntime::Variants::AsyncCompilationMode, bool, bool)
+#13 0x000001033834d4 in ShaderLab::Program::GetMatchingSubProgram(Shader const*, ShaderLab::Pass const*, BuildTargetSelection const&, bool, bool, keywords::LocalKeywordState const&, unsigned int, keywords::LocalKeywordState*, ShaderSnippetResult&, ShaderRuntime::Variants::AsyncCompilationMode, bool, int, int, bool, bool) const
+#14 0x0000010338cff0 in ShaderLab::ShaderState::FindVariantToUse(Shader const*, ShaderLab::Pass const*, ShaderPassContext const&, keywords::LocalKeywordState const&, bool, int, int, bool) const
+#15 0x00000103833b14 in Shader::EditorVariantWarmup()
+#16 0x000001018150e8 in ShaderRuntimeEditor::EditorVariantWarmup::WarmupKnownEditorShaders()
+#17 0x000001018130dc in ShaderRuntimeEditor::EditorVariantWarmup::Warmup()
+#18 0x00000101812ffc in ShaderRuntimeEditor::EditorShader::RecreateAllShaders(core::vector<Shader*, core::allocator<Shader*, 0ul>> const&)
+#19 0x00000101813458 in ShaderRuntimeEditor::EditorShaderLifecycle::ReloadAllShaders()
+#20 0x0000010335094c in ShaderRuntime::ShaderLifecycle::ReloadAllShaders()
+#21 0x00000100d51d6c in invocation function for block in AssetImportWorkerClient::HandleMessage(InitializeMessage const&)::$_0::operator()() const
+#22 0x00000182246ac4 in _dispatch_client_callout
+#23 0x0000018223ca18 in _dispatch_async_and_wait_invoke
+#24 0x00000182246ac4 in _dispatch_client_callout
+#25 0x000001822640e4 in _dispatch_main_queue_drain.cold.5
+#26 0x0000018223bf48 in _dispatch_main_queue_drain
+#27 0x0000018223be84 in _dispatch_main_queue_callback_4CF
+#28 0x000001824b2980 in __CFRUNLOOP_IS_SERVICING_THE_MAIN_DISPATCH_QUEUE__
+#29 0x000001824877dc in __CFRunLoopRun
+#30 0x0000018254135c in _CFRunLoopRunSpecificWithOptions
+#31 0x0000018ef44768 in RunCurrentEventLoopInMode
+#32 0x0000018ef47a90 in ReceiveNextEventCommon
+#33 0x0000018f0d1308 in _BlockUntilNextEventMatchingListInMode
+#34 0x00000186d983c0 in _DPSBlockUntilNextEventMatchingListInMode
+#35 0x00000186891e34 in _DPSNextEvent
+#36 0x0000018735ff44 in -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]
+#37 0x0000018735fc50 in -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]
+#38 0x0000018688a780 in -[NSApplication run]
+#39 0x000001868766dc in NSApplicationMain
+#40 0x00000101004394 in EditorMain(int, char const**)
+#41 0x000001010046a8 in main
+#42 0x00000182021d54 in start

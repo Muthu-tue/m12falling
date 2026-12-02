@@ -1,0 +1,242 @@
+[2026-12-02T22:30:24.231Z][INFO] Command-line: /Applications/Unity/Hub/Editor/6000.6.11f1/Unity.app/Contents/Helpers/PackageManager/Server/UnityPackageManager server -s 34038 --ipc-path /tmp/Unity-Upm-34038.sock -l 2 --log-file /Users/muthukkumarrb/bug/M12_Falling/Logs/upm.log
+[2026-12-02T22:30:24.280Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-34038.sock).
+[2026-12-02T22:30:24.281Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-34038.
+[2026-12-02T22:30:39.448Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:30:40.555Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-02T22:30:40.562Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:30:40.592Z][INFO] config:project:get-registries --> 200 (37 ms)
+[2026-12-02T22:30:40.635Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-12-02T22:30:40.691Z][INFO] project:update-dependencies --> 200 (56 ms)
+[2026-12-02T22:30:40.721Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-12-02T22:30:41.916Z][INFO] project:list-packages --> 200 (2469 ms)
+[2026-12-02T22:30:42.346Z][INFO] project:list-packages --> 200 (1784 ms)
+[2026-12-02T22:30:51.826Z][INFO] project:resolve-packages --> 200 (11105 ms)
+[2026-12-02T22:31:55.212Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:31:55.314Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:31:55.778Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:31:55.938Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-02T22:31:56.002Z][INFO] config:project:get-registries --> 200 (64 ms)
+[2026-12-02T22:31:56.620Z][INFO] project:list-packages --> 200 (1307 ms)
+[2026-12-02T22:31:56.629Z][INFO] project:list-packages --> 200 (1427 ms)
+[2026-12-02T22:31:56.720Z][INFO] project:list-packages --> 200 (942 ms)
+[2026-12-02T22:32:17.812Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:32:17.895Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:32:17.896Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:32:18.238Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-12-02T22:32:18.257Z][INFO] packages:get-all-packageinfo <-- Request received
+params: {}
+[2026-12-02T22:32:20.169Z][INFO] project:list-packages --> 200 (2363 ms)
+[2026-12-02T22:32:20.176Z][INFO] project:list-packages --> 200 (2280 ms)
+[2026-12-02T22:32:20.177Z][INFO] project:list-packages --> 200 (2282 ms)
+[2026-12-02T22:32:21.960Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer"
+}
+[2026-12-02T22:32:21.982Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.netcode.gameobjects"
+}
+[2026-12-02T22:32:21.983Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.multiplayer.playmode"
+}
+[2026-12-02T22:32:22.012Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.transport"
+}
+[2026-12-02T22:32:22.012Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.multiplayer.tools"
+}
+[2026-12-02T22:32:22.400Z][INFO] packages:get-packageinfo --> 200 (417 ms)
+[2026-12-02T22:32:22.400Z][INFO] packages:get-packageinfo --> 200 (388 ms)
+[2026-12-02T22:32:23.174Z][INFO] packages:get-packageinfo --> 200 (1214 ms)
+[2026-12-02T22:32:23.193Z][INFO] packages:get-packageinfo --> 200 (1181 ms)
+[2026-12-02T22:32:23.792Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:32:30.655Z][INFO] project:list-packages --> 200 (6863 ms)
+[2026-12-02T22:32:32.716Z][WARN] Failed to write cached value at key [bundled-package-manifest|com.unity.xr.visionos|3.3.1] ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/1c4336b0'
+{
+  errno: -28,
+  code: 'ENOSPC',
+  syscall: 'open',
+  path: '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/1c4336b0',
+  stack: "Error: ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/1c4336b0'\n" +
+    '    at async open (node:internal/fs/promises:1345:25)\n' +
+    '    at async Object.writeFile (node:internal/fs/promises:1972:14)\n' +
+    '    at async write (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:114:37472)\n' +
+    '    at async Object.putData [as put] (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:116:568)\n' +
+    '    at async cachePutSafe (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:122:8838)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:95449\n' +
+    '    at async Object.withTempFolder (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:101:802)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:94827'
+}
+[2026-12-02T22:32:33.015Z][WARN] Failed to write cached value at key [bundled-package-manifest|com.unity.ml-agents|4.2.0] ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/422d5e7c'
+{
+  errno: -28,
+  code: 'ENOSPC',
+  syscall: 'open',
+  path: '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/422d5e7c',
+  stack: "Error: ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/422d5e7c'\n" +
+    '    at async open (node:internal/fs/promises:1345:25)\n' +
+    '    at async Object.writeFile (node:internal/fs/promises:1972:14)\n' +
+    '    at async write (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:114:37472)\n' +
+    '    at async Object.putData [as put] (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:116:568)\n' +
+    '    at async cachePutSafe (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:122:8838)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:95449\n' +
+    '    at async Object.withTempFolder (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:101:802)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:94827'
+}
+[2026-12-02T22:32:33.107Z][WARN] Failed to write cached value at key [bundled-package-manifest|com.unity.xr.hands|1.9.0] ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/3ef620c1'
+{
+  errno: -28,
+  code: 'ENOSPC',
+  syscall: 'open',
+  path: '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/3ef620c1',
+  stack: "Error: ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/3ef620c1'\n" +
+    '    at async open (node:internal/fs/promises:1345:25)\n' +
+    '    at async Object.writeFile (node:internal/fs/promises:1972:14)\n' +
+    '    at async write (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:114:37472)\n' +
+    '    at async Object.putData [as put] (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:116:568)\n' +
+    '    at async cachePutSafe (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:122:8838)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:95449\n' +
+    '    at async Object.withTempFolder (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:101:802)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:94827'
+}
+[2026-12-02T22:32:35.513Z][WARN] Failed to write cached value at key [bundled-package-manifest|com.unity.terrain-tools|5.3.3] ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/e8c55328'
+{
+  errno: -28,
+  code: 'ENOSPC',
+  syscall: 'open',
+  path: '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/e8c55328',
+  stack: "Error: ENOSPC: no space left on device, open '/Users/muthukkumarrb/Library/Caches/Unity/upm/db/tmp/e8c55328'\n" +
+    '    at async open (node:internal/fs/promises:1345:25)\n' +
+    '    at async Object.writeFile (node:internal/fs/promises:1972:14)\n' +
+    '    at async write (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:114:37472)\n' +
+    '    at async Object.putData [as put] (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:116:568)\n' +
+    '    at async cachePutSafe (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:122:8838)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:95449\n' +
+    '    at async Object.withTempFolder (/home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:101:802)\n' +
+    '    at async /home/bokken/build/output/unity/upm/dist/temp/bundle/app.js:168:94827'
+}
+[2026-12-02T22:32:39.860Z][INFO] packages:get-packageinfo --> 200 (17878 ms)
+[2026-12-02T22:32:40.166Z][INFO] packages:get-all-packageinfo --> 200 (21909 ms)
+[2026-12-02T22:32:40.380Z][INFO] packages:get-all-packageinfo --> 200 (22142 ms)
+[2026-12-02T22:32:40.641Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.terrain-tools@5.3.4"
+}
+[2026-12-02T22:32:40.661Z][INFO] packages:get-packageinfo --> 200 (20 ms)
+[2026-12-02T22:32:41.085Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.addressables@2.11.2"
+}
+[2026-12-02T22:32:41.103Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.mobile.android-logcat@1.4.7"
+}
+[2026-12-02T22:32:41.120Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.performance.profile-analyzer@1.4.2"
+}
+[2026-12-02T22:32:41.121Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.extensions@3.3.1"
+}
+[2026-12-02T22:32:41.135Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.polyspatial.visionos@3.3.1"
+}
+[2026-12-02T22:32:41.144Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.project-auditor-rules@1.0.3"
+}
+[2026-12-02T22:32:41.152Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.scriptablebuildpipeline@3.0.3"
+}
+[2026-12-02T22:32:41.164Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.androidxr-openxr@1.4.2"
+}
+[2026-12-02T22:32:41.171Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arcore@6.6.2"
+}
+[2026-12-02T22:32:41.182Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arfoundation@6.6.2"
+}
+[2026-12-02T22:32:41.196Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.arkit@6.6.2"
+}
+[2026-12-02T22:32:41.209Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.hands@1.9.0"
+}
+[2026-12-02T22:32:41.219Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.interaction.toolkit@3.6.1"
+}
+[2026-12-02T22:32:41.228Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.openxr@1.18.0"
+}
+[2026-12-02T22:32:41.237Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.xr.visionos@3.3.1"
+}
+[2026-12-02T22:32:41.250Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.moderation@1.0.2"
+}
+[2026-12-02T22:32:41.258Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.services.multiplayer@2.4.1"
+}
+[2026-12-02T22:32:41.269Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.steamworks-api@1.0.0"
+}
+[2026-12-02T22:32:41.336Z][INFO] packages:get-packageinfo --> 200 (192 ms)
+[2026-12-02T22:32:41.336Z][INFO] packages:get-packageinfo --> 200 (233 ms)
+[2026-12-02T22:32:41.337Z][INFO] packages:get-packageinfo --> 200 (216 ms)
+[2026-12-02T22:32:41.338Z][INFO] packages:get-packageinfo --> 200 (219 ms)
+[2026-12-02T22:32:41.339Z][INFO] packages:get-packageinfo --> 200 (204 ms)
+[2026-12-02T22:32:41.343Z][INFO] packages:get-packageinfo --> 200 (258 ms)
+[2026-12-02T22:32:41.371Z][INFO] packages:get-packageinfo --> 200 (207 ms)
+[2026-12-02T22:32:41.374Z][INFO] packages:get-packageinfo --> 200 (222 ms)
+[2026-12-02T22:32:41.378Z][INFO] packages:get-packageinfo --> 200 (206 ms)
+[2026-12-02T22:32:41.382Z][INFO] packages:get-packageinfo --> 200 (200 ms)
+[2026-12-02T22:32:41.384Z][INFO] packages:get-packageinfo --> 200 (134 ms)
+[2026-12-02T22:32:41.385Z][INFO] packages:get-packageinfo --> 200 (127 ms)
+[2026-12-02T22:32:41.392Z][INFO] packages:get-packageinfo --> 200 (183 ms)
+[2026-12-02T22:32:41.396Z][INFO] packages:get-packageinfo --> 200 (200 ms)
+[2026-12-02T22:32:41.398Z][INFO] packages:get-packageinfo --> 200 (170 ms)
+[2026-12-02T22:32:41.402Z][INFO] packages:get-packageinfo --> 200 (183 ms)
+[2026-12-02T22:32:41.402Z][INFO] packages:get-packageinfo --> 200 (133 ms)
+[2026-12-02T22:32:41.405Z][INFO] packages:get-packageinfo --> 200 (168 ms)
+[2026-12-02T22:48:06.254Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:48:06.520Z][INFO] project:list-packages --> 200 (271 ms)
+[2026-12-02T22:48:06.547Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-02T22:48:06.708Z][INFO] project:list-packages --> 200 (161 ms)
+[2026-12-02T22:48:06.772Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-02T22:48:06.781Z][INFO] config:project:get-registries --> 200 (9 ms)
+[2026-12-02T22:49:17.473Z][INFO] Received shutdown request (SIGTERM), shutting down Unity Package Manager
