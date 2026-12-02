@@ -29,9 +29,10 @@ public class PlayerController : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if(collision.gameObject.CompareTag("Object"))
+        // During an ambush (and the pause after it) balls are harmless.
+        if(collision.gameObject.CompareTag("Object") && !ObjectFallController.IsAmbush)
         {
-            PlayerDied.Invoke();
+            PlayerDied?.Invoke();
             Destroy(this.gameObject);
         }
     }
