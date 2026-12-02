@@ -15,8 +15,10 @@ public class ObjectFallController : MonoBehaviour
     public static bool IsAmbush { get; private set; }
 
     [Header("Ambush wall")]
-    [SerializeField] float ambushFallTime = 2f;      // seconds for the wall to reach the player
+    [SerializeField] float ambushFallTime = 2f;      // seconds for the first row to reach the player
     [SerializeField] float ambushGap = 0.5f;         // space between balls; must be narrower than the player
+    [SerializeField] int minAmbushRows = 3;
+    [SerializeField] int maxAmbushRows = 5;
     [SerializeField] float openingWaitAfterHit = 3f; // pause after the opening ambush hits
 
     [Header("Random ambushes")]
@@ -91,9 +93,10 @@ public class ObjectFallController : MonoBehaviour
     IEnumerator Ambush(float waitAfterHit)
     {
         IsAmbush = true;
-        SpawnAmbushWall();
-        yield return new WaitForSeconds(ambushFallTime);
+        float timeUntilLastRowHits = SpawnAmbushWall();
+        yield return new WaitForSeconds(timeUntilLastRowHits);
         yield return new WaitForSeconds(waitAfterHit);
+        FallingObject.ClearStuckBalls(); // the pile on the player disappears as normal play resumes
         IsAmbush = false;
     }
 
@@ -102,24 +105,42 @@ public class ObjectFallController : MonoBehaviour
         Instantiate(fallingObject, new Vector3(Random.Range(-10, 10), 10, 0), Quaternion.identity);
     }
 
-    // A full row of balls just above the screen, spaced so the player can't fit between them.
-    void SpawnAmbushWall()
+    // 3-5 rows of balls stacked above the screen, each row spaced so the player can't
+    // fit between its balls. The block falls together at one steady speed: the first
+    // row lands on the player after ambushFallTime, the rows behind it land right after.
+    // Returns how many seconds until the last row hits.
+    float SpawnAmbushWall()
     {
         Camera cam = Camera.main;
-        float diameter = 2f * fallingObject.GetComponent<CircleCollider2D>().radius
-                       * fallingObject.transform.localScale.x;
+        float radius = fallingObject.GetComponent<CircleCollider2D>().radius
+                     * fallingObject.transform.localScale.x;
+        float diameter = 2f * radius;
         float spacing = diameter + ambushGap;
 
         // Cover the whole screen and the whole platform, whichever is wider.
         float halfWidth = Mathf.Max(cam.orthographicSize * cam.aspect, 10f) + diameter;
         float centerX = cam.transform.position.x;
-        float y = cam.transform.position.y + cam.orthographicSize + diameter;
-        float arriveAt = Time.time + ambushFallTime;
+        float firstRowY = cam.transform.position.y + cam.orthographicSize + diameter;
 
-        for (float x = centerX - halfWidth; x <= centerX + halfWidth; x += spacing)
+        // Speed the block needs so the first row lands in exactly ambushFallTime.
+        float playerTop = playerCollider != null ? playerCollider.bounds.max.y : -3f;
+        float speed = (firstRowY - radius - playerTop) / ambushFallTime;
+        float rowDelay = spacing / speed; // time between one row landing and the next
+
+        int rows = Random.Range(minAmbushRows, maxAmbushRows + 1);
+        for (int row = 0; row < rows; row++)
         {
-            GameObject ball = Instantiate(fallingObject, new Vector3(x, y, 0), Quaternion.identity);
-            ball.GetComponent<FallingObject>().MakeAmbushBall(playerCollider, arriveAt);
+            float y = firstRowY + row * spacing;
+            float arriveAt = Time.time + ambushFallTime + row * rowDelay;
+            float offset = (row % 2 == 1) ? spacing / 2f : 0f; // stagger rows like a brick wall
+
+            for (float x = centerX - halfWidth + offset; x <= centerX + halfWidth; x += spacing)
+            {
+                GameObject ball = Instantiate(fallingObject, new Vector3(x, y, 0), Quaternion.identity);
+                ball.GetComponent<FallingObject>().MakeAmbushBall(playerCollider, arriveAt);
+            }
         }
+
+        return ambushFallTime + (rows - 1) * rowDelay;
     }
 }
