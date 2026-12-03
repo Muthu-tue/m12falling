@@ -1,0 +1,27 @@
+# Unity: folders Unity regenerates on its own
+M12_Falling/[Ll]ibrary/
+M12_Falling/[Tt]emp/
+M12_Falling/[Oo]bj/
+M12_Falling/[Ll]ogs/
+M12_Falling/[Bb]uild/
+M12_Falling/[Bb]uilds/
+M12_Falling/[Uu]ser[Ss]ettings/
+M12_Falling/MemoryCaptures/
+
+# IDE project files Unity regenerates (.csproj / .sln)
+M12_Falling/*.csproj
+M12_Falling/*.sln
+M12_Falling/*.slnx
+M12_Falling/.vs/
+M12_Falling/.vscode/
+M12_Falling/.idea/
+
+# Crash and build leftovers
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-buildid.txt
+
+# macOS
+.DS_Store
