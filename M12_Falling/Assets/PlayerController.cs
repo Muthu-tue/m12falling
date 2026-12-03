@@ -6,6 +6,7 @@ public class PlayerController : MonoBehaviour
     float horizontalInput;
     float movespeed = 10f;
     Rigidbody2D rb;
+    bool isDead;
     public event Action PlayerDied;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -29,11 +30,12 @@ public class PlayerController : MonoBehaviour
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        // During an ambush (and the pause after it) balls are harmless.
-        if(collision.gameObject.CompareTag("Object") && !ObjectFallController.IsAmbush)
+        if(!isDead && collision.gameObject.CompareTag("Object"))
         {
+            // The player stays on screen (with the ball stuck to them) instead of
+            // being destroyed; GameController freezes the game.
+            isDead = true;
             PlayerDied?.Invoke();
-            Destroy(this.gameObject);
         }
     }
 }
