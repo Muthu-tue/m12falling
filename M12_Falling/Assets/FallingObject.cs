@@ -11,6 +11,9 @@ public class FallingObject : MonoBehaviour
     // (The camera shows y = -5 to 5; the player stands at about y = -3.6.)
     [SerializeField] float invisibleBelowY = 2f;
 
+    // How strongly gravity pulls the balls: 1 = normal, lower = slower fall.
+    [SerializeField] float gravityScale = 0.5f;
+
     Collider2D col;
     Rigidbody2D rb;
     Renderer rend;
@@ -21,6 +24,7 @@ public class FallingObject : MonoBehaviour
         col = GetComponent<Collider2D>();
         rb = GetComponent<Rigidbody2D>();
         rend = GetComponent<Renderer>();
+        rb.gravityScale = gravityScale;
 
         allBalls.RemoveAll(c => c == null);
         foreach (Collider2D other in allBalls) Physics2D.IgnoreCollision(col, other);

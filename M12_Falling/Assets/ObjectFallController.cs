@@ -7,8 +7,8 @@ public class ObjectFallController : MonoBehaviour
     public GameObject fallingObject;
 
     [Header("Difficulty")]
-    [SerializeField] float startSpawnInterval = 0.5f;  // seconds between balls at the start
-    [SerializeField] float minSpawnInterval = 0.08f;   // fastest it can ever get
+    [SerializeField] float startSpawnInterval = 0.3f;  // seconds between balls at the start
+    [SerializeField] float minSpawnInterval = 0.05f;   // fastest it can ever get
     [SerializeField] float difficultyStep = 5f;        // seconds between difficulty increases
     [SerializeField] float intervalMultiplier = 0.85f; // each increase: interval x 0.85 (more balls)
 
